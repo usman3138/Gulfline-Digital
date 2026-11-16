@@ -6,7 +6,9 @@
   <atom:link href="https://gulflinedigital.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Website and SEO guides for tutors, trainers and freelancers in the UAE.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 13 Nov 2026 08:17:00 +0400</lastBuildDate>
+  <lastBuildDate>Mon, 16 Nov 2026 08:17:00 +0400</lastBuildDate>
+  <item><title>How to Test a Website Speed Fix When Your Site Has Little Traffic</title><link>https://gulflinedigital.com/blog/pagespeed-lab-field-data-small-site.html</link><guid isPermaLink="true">https://gulflinedigital.com/blog/pagespeed-lab-field-data-small-site.html</guid><pubDate>Mon, 16 Nov 2026 08:17:00 +0400</pubDate><category>Performance</category><description>Use repeatable lab runs and an image-size experiment without confusing a Lighthouse score with real-user evidence.</description></item>
+
   <item><title>Domain and Hosting Handover: What a UAE Business Owner Should Receive</title><link>https://gulflinedigital.com/blog/domain-hosting-handover-owner-checklist.html</link><guid isPermaLink="true">https://gulflinedigital.com/blog/domain-hosting-handover-owner-checklist.html</guid><pubDate>Fri, 13 Nov 2026 08:17:00 +0400</pubDate><category>Ownership</category><description>Keep control of renewals, email, backups and supplier access when a small-business website is handed over.</description></item>
 
   <item><title>Before You Sell Services Online in the UAE: A Licence-to-Website Checklist</title><link>https://gulflinedigital.com/blog/uae-online-service-licence-launch-checklist.html</link><guid isPermaLink="true">https://gulflinedigital.com/blog/uae-online-service-licence-launch-checklist.html</guid><pubDate>Wed, 11 Nov 2026 08:17:00 +0400</pubDate><category>Business setup</category><description>Map the service, authority, customer promises and payment setup before launching an online business page.</description></item>
