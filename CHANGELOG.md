@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-18 - Published `blog/arabic-service-page-search-intent.html` (scheduled 2026-11-18); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-16 - Published `blog/pagespeed-lab-field-data-small-site.html` (scheduled 2026-11-16); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-13 - Published `blog/domain-hosting-handover-owner-checklist.html` (scheduled 2026-11-13); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-11 - Published `blog/uae-online-service-licence-launch-checklist.html` (scheduled 2026-11-11); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
