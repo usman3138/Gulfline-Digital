@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-25 - Published `blog/client-review-request-without-incentives.html` (scheduled 2026-11-25); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-23 - Published `blog/service-page-pricing-copy-workshop.html` (scheduled 2026-11-23); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-20 - Published `blog/uae-payment-link-reconciliation.html` (scheduled 2026-11-20); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-18 - Published `blog/arabic-service-page-search-intent.html` (scheduled 2026-11-18); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
