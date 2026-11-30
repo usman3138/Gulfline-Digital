@@ -25,6 +25,12 @@ python tests/scheduled-publisher.test.py
 
 Use Python 3.10+ (standard library only). Tests operate in temporary directories and never publish in this checkout. See [the publisher guide](../docs/scheduled/README.md) for coverage, manifest format, recovery and the editorial calendar. `TODAY` on the real publisher is a writing override, not a preview mode.
 
+### Local evidence — 2026-11-30
+
+- `node tests/check-site.mjs` passed for 35 public pages and 33 sitemap URLs.
+- `node tests/check-scheduled.mjs` passed for both batches and all 26 articles, including both calendars and review dates. Footer equality normalizes Windows and Unix line endings before comparing markup.
+- `python tests/scheduled-publisher.test.py` passed all six regressions using the installed Python 3.13.16 interpreter directly. The temporary backlog fixture published all 26 posts in order and ran both Node checks on the resulting fixture.
+
 ### Local evidence — 2026-11-04
 
 - `node tests/check-site.mjs`: PASS all checks (25 existing public pages, 23 sitemap URLs). Staged articles are intentionally excluded from live discovery until their date.

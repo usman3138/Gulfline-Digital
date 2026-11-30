@@ -1,6 +1,12 @@
 # Project status
 
-## Current update — 2026-11-04
+## Current update — 2026-11-30
+
+Staged 13 English/Arabic articles for 7 December 2026 through 4 January 2027. The [editorial calendar](scheduled/README.md) now covers 26 entries. Each new article has a hypothetical worked example and official sources reviewed on 30 November.
+
+Local validation passed for both Node checks and all six Python publisher regressions. The publisher suite used temporary copies. The new batch remains staged and publication files in the checkout were untouched.
+
+## Previous update — 2026-11-04
 
 Implemented locally: Dubai-day scheduled publisher/workflow, 13 original EN/AR articles staged for 6 November–4 December, identical bilingual related-family footer on all 25 existing pages and queued posts, and bilingual index controls/card descriptions. [Schedule and operations](scheduled/README.md) includes exact dates, content word-count convention and recovery.
 

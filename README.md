@@ -80,8 +80,8 @@ Read [AGENTS.md](AGENTS.md), [MEMORY.md](MEMORY.md) and [current status](docs/PR
 
 ## Scheduled articles
 
-Thirteen English/Arabic articles are staged in `docs/scheduled/` for Monday/Wednesday/Friday dates from 6 November to 4 December 2026. They are not published yet. The [publisher guide and schedule](docs/scheduled/README.md) explains the manifest, Dubai day limit, retries, review and recovery. The workflow will publish only after the manager pushes this change and GitHub Actions runs successfully; pushes to main publish the website automatically.
+The queue in `docs/scheduled/` retains 13 English/Arabic articles scheduled for 6 November to 4 December 2026 and 13 newly staged articles scheduled for 7 December 2026 to 4 January 2027. The [publisher guide and schedule](docs/scheduled/README.md) explains the manifest, Dubai day limit, retries, review and recovery.
 
 Run `node tests/check-site.mjs`, `node tests/check-scheduled.mjs` and `python tests/scheduled-publisher.test.py` before review. Python 3.10+ and Node.js are sufficient; there is no application build. Do not run the publisher in the checkout to preview future articles: its `TODAY` override writes publication files. Use a disposable copy for previews.
 
-The same bilingual “Our apps and sites” footer fragment appears on all 25 existing pages and all staged posts. `family.css` styles it; `site-language.js` supplies language switching on the blog index and new posts. Both languages of each new article share one URL, preserving the requested `data-lang` convention.
+The same bilingual “Our apps and sites” footer fragment appears on public pages and staged posts. `family.css` styles it, and `site-language.js` supplies language switching on the blog index and staged posts. Both languages of each staged article share one URL using the `data-lang` convention.

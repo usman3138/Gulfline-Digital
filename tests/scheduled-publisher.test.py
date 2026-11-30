@@ -98,15 +98,17 @@ class PublisherTests(unittest.TestCase):
             self.assertEqual(sum(i.text == url for i in sitemap.findall('.//s:loc', ns)), 1)
 
     def test_all_posts_and_exhaustion(self):
-        date = dt.date(2027, 1, 1)
-        for offset in range(13):
+        date = dt.date.fromisoformat(self.posts[-1]['date']) + dt.timedelta(days=1)
+        for offset, post in enumerate(self.posts):
             day = (date + dt.timedelta(days=offset)).isoformat()
-            self.assertIn('published ', self.run_day(day))
+            self.assertIn(f"published {post['slug']}.html on {day}", self.run_day(day))
             self.assertEqual(len(self.published()), offset + 1)
         before = self.snapshot()
-        self.assertIn('nothing to publish', self.run_day('2027-02-01'))
+        after_backlog = (date + dt.timedelta(days=len(self.posts))).isoformat()
+        self.assertIn('nothing to publish', self.run_day(after_backlog))
         self.assertEqual(before, self.snapshot())
-        self.assertEqual(len(list(self.queue.glob('*.html'))), 13, 'Preserve review sources')
+        self.assertEqual({p.name for p in self.queue.glob('*.html')},
+                         {p['slug'] + '.html' for p in self.posts}, 'Preserve review sources')
         # Validate the fully published static site with the real Node checks.
         # Add unchanged assets after publication so fixtures stay lightweight
         # during the retry snapshots above.
