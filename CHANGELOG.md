@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-04 - Published `blog/website-redesign-preserve-urls-checklist.html` (scheduled 2026-12-04); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-02 - Published `blog/booking-deposit-confirmation-workflow.html` (scheduled 2026-12-02); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-30 - Published `blog/qr-code-offline-campaign-test.html` (scheduled 2026-11-30); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-11-30 - Staged 13 bilingual articles for 2026-12-07 through 2027-01-04 in `docs/scheduled/`; the batch is not published.
