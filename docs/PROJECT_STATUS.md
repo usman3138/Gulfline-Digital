@@ -2,7 +2,7 @@
 
 ## Current update — 2026-12-09
 
-Implemented the English and Arabic project-intake form with contact-page links. Local site checks and bilingual Node message-link checks passed. Not published or versioned.
+Implemented the English and Arabic project-intake form with contact-page links. Local site checks and bilingual Node message-link checks passed. Published live 2026-12-09 (checked in Chrome on a local preview, EN and AR; no version number used on this site). Pages are noindex and not in the sitemap.
 
 ## Previous update — 2026-11-30
 
