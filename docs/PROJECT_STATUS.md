@@ -1,6 +1,10 @@
 # Project status
 
-## Current update — 2026-11-30
+## Current update — 2026-12-09
+
+Implemented the English and Arabic project-intake form with contact-page links. Local site checks and bilingual Node message-link checks passed. Not published or versioned.
+
+## Previous update — 2026-11-30
 
 Staged 13 English/Arabic articles for 7 December 2026 through 4 January 2027. The [editorial calendar](scheduled/README.md) now covers 26 entries. Each new article has a hypothetical worked example and official sources reviewed on 30 November.
 

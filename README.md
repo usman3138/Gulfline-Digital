@@ -30,6 +30,7 @@ There is no `src/` folder: the site is served straight from the repo root, so fi
 ```
 index.html              → home page (English + Arabic toggle)
 about.html, services.html, contact.html, privacy.html, terms.html
+start-project.html      → project intake for WhatsApp or email (Arabic-first copy in ar/)
 checkout.html           → order form, pays through PayPal
 account.html            → sign-in page (Supabase, not switched on yet)
 ar/                     → Arabic-first copies of the main pages

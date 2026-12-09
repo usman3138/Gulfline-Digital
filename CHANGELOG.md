@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-09 - Added English and Arabic project-intake pages and contact links, with local validation and a message preview for WhatsApp, email or copying. Published (page is noindex and not in the sitemap).
 - 2026-12-07 - Published `blog/contact-form-error-recovery.html` (scheduled 2026-12-07); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-04 - Published `blog/website-redesign-preserve-urls-checklist.html` (scheduled 2026-12-04); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-02 - Published `blog/booking-deposit-confirmation-workflow.html` (scheduled 2026-12-02); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.

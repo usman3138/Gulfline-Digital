@@ -40,12 +40,18 @@ Use Python 3.10+ (standard library only). Tests operate in temporary directories
 - No physical-device test, live checkout/payment, campaign send, production deployment or Actions execution. The legacy blog article bodies were not translated or manually re-reviewed in this work.
 - Documentation validation: nine affected Markdown files are nonempty; all 55 local Markdown links resolve. `git diff --check` passed, and the prohibited-brand scan found no mentions in the affected site/content files. The full-publication fixture also passed both Node checks after all 13 articles were published inside its temporary copy.
 
+### Project intake evidence — 2026-12-09
+
+- `node tests/check-site.mjs` passed for 37 pages and 33 sitemap URLs.
+- A scratch Node probe ran the intake script against local form fixtures for both languages. It checked that the WhatsApp `text` parameter and email body decoded to the preview, that all 12 answered fields were included, and that long descriptions were shortened to 1,500 characters. It also checked consent, malformed website links and editing.
+- Browser rendering, clipboard behavior and live message delivery remain unverified.
+
 ## By hand, before a push
 
 - Open the changed page on desktop width and phone width.
 - Switch to Arabic: text is right-to-left, nothing is left in English, the WhatsApp number reads correctly.
 - No button is hidden behind the floating WhatsApp button.
-- New page or post is in `sitemap.xml` (and `blog/index.html` + `blog/rss.xml` for a post).
+- New indexable page or post is in `sitemap.xml` (and `blog/index.html` + `blog/rss.xml` for a post). The project-intake routes are excluded.
 
 ## After a push (live site)
 

@@ -20,12 +20,13 @@ Browser  ->  Hostinger (gulflinedigital.com)  <-  git push to main (GitHub)
 | `index.html` | Home: hero, pricing card, services, our work, "From the blog" |
 | `services.html` | All services |
 | `about.html`, `contact.html`, `privacy.html`, `terms.html` | Standard pages |
+| `start-project.html`, `ar/start-project.html` | Project intake and message preview |
 | `checkout.html` | Order form and payment |
 | `account.html` | Sign in / sign up |
 | `ar/*.html` | Arabic-first copies of home, about, services, contact, privacy, terms |
 | `blog/*.html` | 10 articles + `index.html` + `rss.xml` |
 
-Each page is self-contained: its CSS and JavaScript are inside the HTML file. Shared scripts are only `auth-nav.js`, `supabase-config.js` and `construction-banner.js`.
+Most pages keep page-specific CSS and JavaScript inside the HTML file. Shared assets include the site styles, navigation and banner scripts, and the intake files described below.
 
 ## Two languages
 
@@ -34,6 +35,10 @@ Every text block exists twice, marked `data-lang="en"` and `data-lang="ar"`; a t
 ## Checkout
 
 `checkout.html` lists the products and add-ons with prices in AED. The total is converted to USD and the "Pay now" button opens a `paypal.me` link for that amount. There is no payment backend: the site itself records nothing about the order.
+
+## Project intake
+
+The contact pages link to the English and Arabic project forms. Both routes use `project-intake.css` and `project-intake.js`. The language toggle keeps answers in place and updates the form and message labels. The form validates answers in the browser and prepares a reviewable message of at most 1,500 characters, with a localized note if the description is shortened. Customers can edit, copy, open WhatsApp or open an email draft. The form has no backend, request API or answer storage. Both pages use `noindex,follow` and are omitted from `sitemap.xml`.
 
 ## Sign-in
 

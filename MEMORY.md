@@ -1,6 +1,8 @@
 # Gulfline Digital documentation handoff
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-09.
+
+2026-12-09: Implemented bilingual project intake at `/start-project.html` and `/ar/start-project.html` with a local message preview and WhatsApp, email and copy actions. Site check and bilingual Node URL round trips passed. Browser and delivery checks remain open. The pages are unpublished and excluded from the sitemap.
 
 Current phase: Editorial review of the second batch. Thirteen English/Arabic articles are staged for 2026-12-07 through 2027-01-04, alongside the first 13 retained entries. See the [publisher guide and calendar](docs/scheduled/README.md).
 
