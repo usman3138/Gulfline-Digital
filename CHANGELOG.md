@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-12 - Published `blog/search-ads-query-review.html` (scheduled 2026-12-11); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-09 - Published `blog/business-profile-special-hours-workflow.html` (scheduled 2026-12-09); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-09 - Added English and Arabic project-intake pages and contact links, with local validation and a message preview for WhatsApp, email or copying. Published (page is noindex and not in the sitemap).
 - 2026-12-07 - Published `blog/contact-form-error-recovery.html` (scheduled 2026-12-07); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
