@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-16 - Published `blog/storefront-relocation-maps-checklist.html` (scheduled 2026-12-16); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-15 - Published `blog/service-gallery-image-alt-text.html` (scheduled 2026-12-14); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-12 - Published `blog/search-ads-query-review.html` (scheduled 2026-12-11); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-09 - Published `blog/business-profile-special-hours-workflow.html` (scheduled 2026-12-09); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
