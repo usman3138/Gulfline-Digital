@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-17 - Added `leads/find_leads.py` (Google Places API New text search for businesses with no website; key from `GOOGLE_PLACES_KEY`, `.env` git-ignored). Internal tool, not part of the site, nothing deployed. Logic checked with mock data; live API run pending a key.
 - 2026-12-16 - Published `blog/storefront-relocation-maps-checklist.html` (scheduled 2026-12-16); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-15 - Published `blog/service-gallery-image-alt-text.html` (scheduled 2026-12-14); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-12 - Published `blog/search-ads-query-review.html` (scheduled 2026-12-11); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
