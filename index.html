@@ -406,26 +406,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .audience-card:hover img{transform:none;}
   }
 
-  /* Our work / client area */
-  .work{padding:70px 24px;background:var(--sand);}
-  .work-inner{max-width:1080px;margin:0 auto;text-align:center;}
-  .work-eyebrow{display:inline-block;font-size:0.8rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--coral);margin-bottom:10px;}
-  .work-inner h2{font-size:clamp(1.5rem,3.2vw,2rem);color:var(--teal-deep);margin-bottom:12px;}
-  .work-sub{color:#4a5a5c;font-size:1.02rem;max-width:560px;margin:0 auto 40px;}
-  .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;text-align:start;}
-  .work-card{display:block;background:var(--white);border:1px solid rgba(13,27,42,0.08);border-radius:16px;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease;}
-  .work-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(13,27,42,0.12);}
-  .work-card-img{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;background:var(--teal-deep);}
-  .work-card-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;}
-  .work-card-img-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,var(--teal-deep),var(--teal-mid));color:rgba(255,253,249,0.75);}
-  .work-card-img-placeholder svg{opacity:0.8;}
-  .work-placeholder-label{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;color:var(--coral-bright);}
-  .work-status{position:absolute;top:12px;inset-inline-end:12px;padding:4px 12px;border-radius:999px;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--white);}
-  .work-status.live{background:#2FA86A;}
-  .work-status.progress{background:var(--coral);}
-  .work-card-body{padding:20px 22px;}
-  .work-card-body h3{font-size:1.1rem;color:var(--teal-deep);margin-bottom:8px;font-family:'Space Grotesk',sans-serif;}
-  .work-card-body p{font-size:0.92rem;color:#5a6a6c;}
+  /* Our work */
+  .gd-work{background:var(--teal-deep);color:var(--sand);padding:clamp(56px,8vw,104px) max(5vw,16px);box-sizing:border-box}
+  .gd-work *{box-sizing:border-box;min-width:0}
+  .gd-work .gd-in{max-width:1240px;margin:0 auto}
+  .gd-work .gd-kicker{color:var(--coral);font-weight:700;margin:0 0 8px}
+  .gd-work h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.5vw,48px);line-height:1.08;margin:0 0 12px;color:var(--sand-light)}
+  .gd-work .gd-lead{max-width:640px;color:#cfc6b4;font-size:17px;margin:0 0 28px}
+  .gd-work .gd-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .gd-work .gd-filter button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(201,169,97,.45);background:transparent;color:var(--sand);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+  .gd-work .gd-filter button[aria-pressed=true]{background:var(--coral);color:var(--teal-deep);border-color:var(--coral)}
+  .gd-work .gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+  .gd-work .gd-card{background:var(--teal-mid);border:1px solid rgba(201,169,97,.22);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .gd-work .gd-thumb{height:150px;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;color:#fff;padding:16px;text-align:center}
+  .gd-work .gd-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .gd-work .gd-badge{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px}
+  .gd-work .b-live{background:#1f6f4a;color:#e9fff3}
+  .gd-work .b-proposal{background:var(--coral-bright);color:var(--teal-deep)}
+  .gd-work .b-concept{background:#7C6BFF;color:#fff}
+  .gd-work .b-sample{background:var(--sand);color:var(--teal-deep)}
+  .gd-work h3{margin:0;font-size:20px;color:var(--sand-light)}
+  .gd-work .gd-body p{margin:0;color:#cfc6b4;font-size:15px;line-height:1.55}
+  .gd-work .gd-tags{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--coral)}
+  .gd-work .gd-link{margin-top:auto;padding-top:10px;color:var(--coral-bright);font-weight:700;text-decoration:none}
+  .gd-work .gd-link:hover{text-decoration:underline}
+  .gd-work .gd-note{font-size:13px;color:#a99f8c;margin-top:22px}
+  .gd-work button:focus-visible,.gd-work a:focus-visible{outline:3px solid var(--coral-bright);outline-offset:2px}
+  .gd-work .gd-card[hidden]{display:none}
 
   /* Add-ons teaser */
   .addons{padding:70px 24px;background:var(--sand-light);}
@@ -847,44 +854,104 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<section class="work reveal" id="work">
-  <div class="work-inner">
-    <span class="work-eyebrow" data-lang="en">Our work</span>
-    <span class="work-eyebrow" data-lang="ar">أعمالنا</span>
-    <h2 data-lang="en">Projects live &amp; in progress</h2>
-    <h2 data-lang="ar">مشاريع منجزة وقيد التنفيذ</h2>
-    <p class="work-sub" data-lang="en">A look at what we're building — our own products, and client sites like yours.</p>
-    <p class="work-sub" data-lang="ar">لمحة عما نبنيه — منتجاتنا الخاصة، ومواقع العملاء مثل موقعك.</p>
+<section class="gd-work" id="work" aria-labelledby="gd-work-title">
+<div class="gd-in">
+<p class="gd-kicker"><span data-lang="en">Our work</span><span data-lang="ar">أعمالنا</span></p>
+<h2 id="gd-work-title"><span data-lang="en">Websites we have built and designed</span><span data-lang="ar">مواقع قمنا ببنائها وتصميمها</span></h2>
+<p class="gd-lead"><span data-lang="en">Live projects, a client redesign proposal, a concept for a local garage, and sample websites for common small businesses. Each card says which it is.</span><span data-lang="ar">مشاريع منشورة، ومقترح إعادة تصميم لعميل، وتصميم مبدئي لورشة محلية، ومواقع نموذجية لأنشطة تجارية صغيرة. كل بطاقة توضّح نوع العمل.</span></p>
 
-    <div class="work-grid">
-      <a class="work-card" href="https://easytoolbox.io" target="_blank" rel="noopener">
-        <div class="work-card-img">
-          <img src="images/work-easytoolbox.png" alt="EasyToolbox.io" loading="lazy" width="700" height="440">
-          <span class="work-status live" data-lang="en">Live</span>
-          <span class="work-status live" data-lang="ar">مباشر</span>
-        </div>
-        <div class="work-card-body">
-          <h3>EasyToolbox.io</h3>
-          <p data-lang="en">200+ free online calculators &amp; tools for finance, health, math and everyday life.</p>
-          <p data-lang="ar">أكثر من ٢٠٠ حاسبة وأداة مجانية للمالية والصحة والرياضيات وحياتك اليومية.</p>
-        </div>
-      </a>
+<div class="gd-filter" role="group" aria-label="Filter projects">
+<button type="button" aria-pressed="true" data-f="all"><span data-lang="en">All</span><span data-lang="ar">الكل</span></button>
+<button type="button" aria-pressed="false" data-f="live"><span data-lang="en">Live projects</span><span data-lang="ar">مشاريع منشورة</span></button>
+<button type="button" aria-pressed="false" data-f="design"><span data-lang="en">Proposals and concepts</span><span data-lang="ar">مقترحات وتصاميم مبدئية</span></button>
+<button type="button" aria-pressed="false" data-f="sample"><span data-lang="en">Sample websites</span><span data-lang="ar">مواقع نموذجية</span></button>
+</div>
 
-      <a class="work-card" href="https://getfaloos.com" target="_blank" rel="noopener">
-        <div class="work-card-img work-card-img-placeholder">
-          <span class="work-status progress" data-lang="en">In Progress</span>
-          <span class="work-status progress" data-lang="ar">قيد التنفيذ</span>
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-          <span class="work-placeholder-label">Faloos</span>
-        </div>
-        <div class="work-card-body">
-          <h3>Faloos</h3>
-          <p data-lang="en">A new app, currently in development — launching soon at getfaloos.com.</p>
-          <p data-lang="ar">تطبيق جديد قيد التطوير حاليًا — سيُطلق قريبًا على getfaloos.com.</p>
-        </div>
-      </a>
-    </div>
-  </div>
+<div class="gd-grid">
+
+<article class="gd-card" data-k="live">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#0f4c57,#1a7a8f)">EasyToolbox.io</div>
+<div class="gd-body">
+<span class="gd-badge b-live"><span data-lang="en">Live site</span><span data-lang="ar">موقع منشور</span></span>
+<h3>EasyToolbox.io</h3>
+<p><span data-lang="en">A free tools site with 100+ calculators and tools, including UAE gratuity, VAT and final settlement calculators. Fast static pages, plus an Android app.</span><span data-lang="ar">موقع أدوات مجاني يضم أكثر من 100 حاسبة وأداة، منها حاسبات مكافأة نهاية الخدمة وضريبة القيمة المضافة في الإمارات. صفحات سريعة وتطبيق أندرويد.</span></p>
+<div class="gd-tags"><span>HTML/CSS/JS</span><span>SEO</span><span>Android</span></div>
+<a class="gd-link" href="https://easytoolbox.io" target="_blank" rel="noopener"><span data-lang="en">Visit site</span><span data-lang="ar">زيارة الموقع</span></a>
+</div></article>
+
+<article class="gd-card" data-k="live">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#1d2b3f,#3b5577)">Al Thiqah Auto Maint</div>
+<div class="gd-body">
+<span class="gd-badge b-live"><span data-lang="en">Live site</span><span data-lang="ar">موقع منشور</span></span>
+<h3><span data-lang="en">Al Thiqah Auto Maintenance, Sharjah</span><span data-lang="ar">الثقة لصيانة السيارات، الشارقة</span></h3>
+<p><span data-lang="en">Bilingual English and Arabic site for a car workshop: denting and painting, servicing, a booking form, opening hours, gallery, and WhatsApp and call buttons.</span><span data-lang="ar">موقع باللغتين العربية والإنجليزية لورشة سيارات: السمكرة والصبغ والصيانة ونموذج حجز ومواعيد العمل ومعرض صور وأزرار واتساب والاتصال.</span></p>
+<div class="gd-tags"><span>Auto services</span><span>EN/AR</span><span>Booking form</span></div>
+<a class="gd-link" href="https://althiqahautomaint.com/" target="_blank" rel="noopener"><span data-lang="en">Visit site</span><span data-lang="ar">زيارة الموقع</span></a>
+</div></article>
+
+<article class="gd-card" data-k="live">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#0a6b4f,#2fa37a)">Faloos</div>
+<div class="gd-body">
+<span class="gd-badge b-live"><span data-lang="en">Live app</span><span data-lang="ar">تطبيق منشور</span></span>
+<h3>Faloos</h3>
+<p><span data-lang="en">An expense tracker app for loans, cards and daily spending, with its own website.</span><span data-lang="ar">تطبيق لتتبع المصاريف والقروض والبطاقات، مع موقع خاص به.</span></p>
+<div class="gd-tags"><span>Android</span><span>Website</span></div>
+<a class="gd-link" href="https://getfaloos.com" target="_blank" rel="noopener"><span data-lang="en">Visit site</span><span data-lang="ar">زيارة الموقع</span></a>
+</div></article>
+
+<article class="gd-card" data-k="design">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#3a2a12,#b3812f)">Al Saafi Parts</div>
+<div class="gd-body">
+<span class="gd-badge b-proposal"><span data-lang="en">Redesign proposal</span><span data-lang="ar">مقترح إعادة تصميم</span></span>
+<h3>Al Saafi Heavy Motor Parts</h3>
+<p><span data-lang="en">A new homepage design proposed for a heavy equipment parts supplier: faster part search, quote requests and WhatsApp ordering.</span><span data-lang="ar">تصميم مقترح لصفحة رئيسية جديدة لمورد قطع غيار المعدات الثقيلة: بحث أسرع عن القطع وطلب عروض الأسعار والطلب عبر واتساب.</span></p>
+<div class="gd-tags"><span>E-commerce</span><span>EN/AR</span></div>
+<span class="gd-link"><span data-lang="en">Preview on request</span><span data-lang="ar">المعاينة عند الطلب</span></span>
+</div></article>
+
+<article class="gd-card" data-k="design">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#123a6b,#ff7a1a)">Al Wasaif Garage</div>
+<div class="gd-body">
+<span class="gd-badge b-concept"><span data-lang="en">Concept design</span><span data-lang="ar">تصميم مبدئي</span></span>
+<h3>Al Wasaif Garage, Ajman</h3>
+<p><span data-lang="en">A concept website for a car repair garage in Ajman: services, how a visit works, and a booking form.</span><span data-lang="ar">تصميم مبدئي لموقع ورشة تصليح سيارات في عجمان: الخدمات وخطوات الزيارة ونموذج حجز.</span></p>
+<div class="gd-tags"><span>Auto repair</span><span>Booking form</span></div>
+<a class="gd-link" href="/samples/garage/" target="_blank" rel="noopener"><span data-lang="en">View concept</span><span data-lang="ar">عرض التصميم</span></a>
+</div></article>
+
+<article class="gd-card" data-k="sample">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#0d4f5c,#e8704a)">Marsa Lumen</div>
+<div class="gd-body">
+<span class="gd-badge b-sample"><span data-lang="en">Sample website</span><span data-lang="ar">موقع نموذجي</span></span>
+<h3><span data-lang="en">Hotel website</span><span data-lang="ar">موقع فندق</span></h3>
+<p><span data-lang="en">Rooms with prices, amenities, dining hours and a booking request form, for a fictional seaside hotel.</span><span data-lang="ar">غرف بأسعارها ومرافق ومواعيد المطعم ونموذج طلب حجز، لفندق ساحلي افتراضي.</span></p>
+<div class="gd-tags"><span>Hospitality</span><span>Booking form</span></div>
+<a class="gd-link" href="/samples/hotel/" target="_blank" rel="noopener"><span data-lang="en">View sample</span><span data-lang="ar">عرض النموذج</span></a>
+</div></article>
+
+<article class="gd-card" data-k="sample">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#1b110d,#9e2a1f)">Ember Lane</div>
+<div class="gd-body">
+<span class="gd-badge b-sample"><span data-lang="en">Sample website</span><span data-lang="ar">موقع نموذجي</span></span>
+<h3><span data-lang="en">Restaurant website</span><span data-lang="ar">موقع مطعم</span></h3>
+<p><span data-lang="en">A tabbed menu with prices, opening hours and table reservations, for a fictional grill restaurant.</span><span data-lang="ar">قائمة طعام بأقسام وأسعار ومواعيد العمل وحجز الطاولات، لمطعم مشويات افتراضي.</span></p>
+<div class="gd-tags"><span>Food</span><span>Reservations</span></div>
+<a class="gd-link" href="/samples/restaurant/" target="_blank" rel="noopener"><span data-lang="en">View sample</span><span data-lang="ar">عرض النموذج</span></a>
+</div></article>
+
+<article class="gd-card" data-k="sample">
+<div class="gd-thumb" style="background:linear-gradient(135deg,#1f8a4c,#ffc83d)">Corner Basket</div>
+<div class="gd-body">
+<span class="gd-badge b-sample"><span data-lang="en">Sample website</span><span data-lang="ar">موقع نموذجي</span></span>
+<h3><span data-lang="en">General store website</span><span data-lang="ar">موقع بقالة</span></h3>
+<p><span data-lang="en">Product search, categories, a basket and a ready WhatsApp order message, for a fictional mini mart.</span><span data-lang="ar">بحث عن المنتجات وأقسام وسلة مشتريات ورسالة طلب جاهزة لواتساب، لبقالة افتراضية.</span></p>
+<div class="gd-tags"><span>Retail</span><span>WhatsApp orders</span></div>
+<a class="gd-link" href="/samples/store/" target="_blank" rel="noopener"><span data-lang="en">View sample</span><span data-lang="ar">عرض النموذج</span></a>
+</div></article>
+
+</div>
+<p class="gd-note"><span data-lang="en">Sample websites use fictional brands to show what we can build for your business.</span><span data-lang="ar">المواقع النموذجية تستخدم أسماء تجارية افتراضية لعرض ما يمكننا بناؤه لنشاطك التجاري.</span></p>
+</div>
 </section>
 
 <section class="spotlight reveal" id="spotlight-demo">
@@ -1205,6 +1272,14 @@ function restartTypedLines(selector){
 }
 setInterval(()=>restartTypedLines('.code-bg pre'), 9800);
 setInterval(()=>restartTypedLines('.price-card-code pre'), 6600);
+
+// Our work: project filter
+document.querySelectorAll('.gd-filter button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.gd-filter button').forEach(b=>b.setAttribute('aria-pressed', String(b === btn)));
+    document.querySelectorAll('.gd-card').forEach(c=>{ c.hidden = btn.dataset.f !== 'all' && c.dataset.k !== btn.dataset.f; });
+  });
+});
 
 function setLang(lang){
   const html = document.documentElement;

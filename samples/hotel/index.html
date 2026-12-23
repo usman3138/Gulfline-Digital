@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marsa Lumen hotel sample</title>
+<meta name="claude:search" content="A sample website for a fictional seaside boutique hotel called Marsa Lumen. Visitors browse rooms with nightly prices, amenities, dining and guest information, and fill in a booking request form. It has an illustrated sunset beach hero in sand and sea tones. A hotel landing page template for a web design portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#0c1a20);--ink:light-dark(#14262c,#eef3f2);--soft:light-dark(#4b5d62,#a8bcc0);--sea:#0d4f5c;--sand:light-dark(#efe3cf,#16303a);--coral:#e8704a;--card:light-dark(#ffffff,#122830);--line:light-dark(#e2d8c6,#24414b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{font-family:Fraunces,serif;font-size:24px;font-weight:600;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sea);color:#fff;font-size:16px}
+.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--soft);font-weight:500}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:760px){.links{display:none}}
+.hero{position:relative;color:#fff;background:#0d3e4a;overflow:hidden}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-block:clamp(80px,14vw,170px) clamp(120px,14vw,190px)}
+.hero p{font-size:19px;max-width:520px;color:#f4e9dc}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.quick{position:relative;margin-top:-64px;z-index:2}
+.qform{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;align-items:end;box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+label{display:grid;gap:6px;font-size:14px;font-weight:700;color:var(--soft)}
+input,select,textarea{font:16px Manrope,sans-serif;min-height:46px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.stats div{border-top:2px solid var(--sea);padding-top:10px}
+.stats strong{display:block;font-family:Fraunces,serif;font-size:36px;color:var(--sea)}
+:root[data-theme=dark] .stats strong{color:#7fc8d3}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stats strong{color:#7fc8d3}}
+@media(max-width:820px){.intro{grid-template-columns:1fr}}
+.rooms{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:28px}
+.room{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.room .body{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.room .price{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line)}
+.room .price strong{font-size:22px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;color:var(--soft);font-size:14px}
+.tags span{background:var(--sand);padding:3px 10px;border-radius:999px}
+.amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:28px}
+.amen div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.amen svg{width:44px;height:44px}
+.amen p{margin:4px 0 0;color:var(--soft)}
+.dine{background:var(--sea);color:#f1f6f5}
+.dine .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.dine ul{list-style:none;padding:0;margin:20px 0 0}
+.dine li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+@media(max-width:820px){.dine .wrap{grid-template-columns:1fr}}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+.bform{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bform .full{grid-column:1/-1}
+.msg{grid-column:1/-1;margin:0;font-weight:700;color:var(--sea)}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.bform{grid-template-columns:1fr}}
+.info dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:18px 0}
+.info dt{font-weight:700}.info dd{margin:0;color:var(--soft)}
+footer{background:#0a2a32;color:#cfe0e2;padding-block:40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer small{color:#9fbcc1}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><b>M</b>Marsa Lumen</a>
+<div class="links"><a href="#rooms">Rooms</a><a href="#amenities">Amenities</a><a href="#dining">Dining</a><a href="#book">Book</a></div>
+<a class="btn" href="#book">Book a stay</a>
+</nav></div></header>
+
+<section class="hero" id="top">
+<svg class="scene" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5d6b"/><stop offset=".55" stop-color="#e6936a"/><stop offset="1" stop-color="#f6c98e"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c7f8c"/><stop offset="1" stop-color="#0d3e4a"/></linearGradient>
+<linearGradient id="sandg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c99c"/><stop offset="1" stop-color="#c99f6c"/></linearGradient>
+</defs>
+<rect width="1440" height="720" fill="url(#sky)"/>
+<circle cx="1040" cy="400" r="86" fill="#ffe3b0" opacity=".95"/>
+<path d="M0 420 Q240 380 480 410 T960 400 T1440 405 V470 H0Z" fill="#7aa9a8" opacity=".45"/>
+<rect y="430" width="1440" height="160" fill="url(#sea)"/>
+<path d="M980 445 h120 M1000 470 h80 M1010 495 h60" stroke="#ffe3b0" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+<path d="M0 560 Q360 520 720 552 T1440 540 V720 H0Z" fill="url(#sandg)"/>
+<!-- hotel building -->
+<g transform="translate(210 250)">
+<rect x="0" y="40" width="380" height="250" rx="6" fill="#f4ede1"/>
+<rect x="0" y="40" width="380" height="250" rx="6" fill="#000" opacity=".05"/>
+<rect x="380" y="70" width="40" height="220" fill="#d8ccb8"/>
+<rect x="-10" y="28" width="400" height="18" rx="4" fill="#0d4f5c"/>
+<g fill="#244d57">
+<rect x="28" y="70" width="50" height="40" rx="4"/><rect x="104" y="70" width="50" height="40" rx="4"/><rect x="180" y="70" width="50" height="40" rx="4"/><rect x="256" y="70" width="50" height="40" rx="4"/><rect x="320" y="70" width="40" height="40" rx="4"/>
+<rect x="28" y="136" width="50" height="40" rx="4"/><rect x="104" y="136" width="50" height="40" rx="4"/><rect x="180" y="136" width="50" height="40" rx="4"/><rect x="256" y="136" width="50" height="40" rx="4"/><rect x="320" y="136" width="40" height="40" rx="4"/>
+</g>
+<g fill="#ffd48a"><rect x="104" y="136" width="50" height="40" rx="4"/><rect x="256" y="70" width="50" height="40" rx="4"/><rect x="28" y="136" width="50" height="40" rx="4"/></g>
+<g stroke="#f4ede1" stroke-width="3"><path d="M20 120h345M20 186h345"/></g>
+<rect x="150" y="214" width="80" height="76" rx="40" fill="#0d4f5c"/>
+<rect x="160" y="226" width="60" height="64" rx="30" fill="#ffd48a" opacity=".85"/>
+<rect x="20" y="220" width="100" height="10" rx="5" fill="#e8704a"/><rect x="260" y="220" width="100" height="10" rx="5" fill="#e8704a"/>
+</g>
+<!-- palms -->
+<g fill="none" stroke="#1d3a33" stroke-linecap="round">
+<path d="M150 600 Q140 470 175 360" stroke-width="12"/>
+<path d="M660 610 Q675 500 640 400" stroke-width="10"/>
+</g>
+<g fill="#1f4a3d">
+<path d="M175 360 q-70 -10 -110 30 q60 -10 110 -18z"/><path d="M175 360 q60 -40 120 -10 q-60 0 -120 22z"/><path d="M175 360 q-20 -60 20 -100 q-6 50 -12 100z"/><path d="M175 360 q-80 20 -100 80 q40 -50 100 -66z"/><path d="M175 360 q70 10 100 70 q-50 -40 -100 -52z"/>
+<path d="M640 400 q-60 -10 -100 25 q55 -8 100 -14z"/><path d="M640 400 q55 -35 110 -8 q-55 0 -110 20z"/><path d="M640 400 q-20 -55 18 -90 q-6 45 -10 90z"/><path d="M640 400 q65 10 92 62 q-46 -36 -92 -48z"/>
+</g>
+<ellipse cx="160" cy="606" rx="60" ry="10" fill="#000" opacity=".12"/>
+<!-- umbrellas -->
+<g transform="translate(860 560)"><path d="M0 0 v-70" stroke="#5a3b26" stroke-width="5"/><path d="M-60 -66 Q0 -120 60 -66Z" fill="#e8704a"/><path d="M-60 -66 Q-30 -80 0 -66 Q30 -80 60 -66" fill="#f6efe3"/><rect x="-40" y="-8" width="70" height="10" rx="5" fill="#f4ede1"/></g>
+<g transform="translate(1180 575)"><path d="M0 0 v-64" stroke="#5a3b26" stroke-width="5"/><path d="M-54 -60 Q0 -110 54 -60Z" fill="#0d4f5c"/><rect x="-34" y="-8" width="62" height="10" rx="5" fill="#f4ede1"/></g>
+<rect width="1440" height="720" fill="#082c35" opacity=".28"/>
+</svg>
+<div class="wrap">
+<h1>A quiet seafront stay, ten steps from the sand</h1>
+<p>Marsa Lumen is a 42-room boutique hotel with a private beach, an infinity pool and a rooftop grill. Free breakfast and late checkout on every direct booking.</p>
+<div class="cta"><a class="btn" href="#book">Check availability</a><a class="btn ghost" href="#rooms">See the rooms</a></div>
+</div>
+</section>
+
+<div class="wrap quick">
+<form class="qform" id="quick">
+<label>Check-in<input type="date" id="q-in" required></label>
+<label>Check-out<input type="date" id="q-out" required></label>
+<label>Guests<select id="q-guests"><option>1 adult</option><option selected>2 adults</option><option>2 adults, 1 child</option><option>Family of 4</option></select></label>
+<button class="btn" type="submit">Find rooms</button>
+</form>
+</div>
+
+<section class="band" id="about"><div class="wrap intro">
+<div>
+<h2>Made for slow mornings and long sunsets</h2>
+<p>Every room faces the water. Wake to the sound of waves, take breakfast on the terrace, and spend the afternoon between the pool and the beach. Our team arranges airport pickup, desert trips and dinner bookings for you.</p>
+<div class="stats"><div><strong>42</strong>rooms and suites</div><div><strong>120 m</strong>private beach</div><div><strong>25 min</strong>from the airport</div></div>
+</div>
+<svg viewBox="0 0 480 360" role="img" aria-label="Illustration of a pool deck with loungers facing the sea">
+<rect width="480" height="360" rx="24" fill="#cfe6e4"/>
+<rect y="0" width="480" height="150" rx="24" fill="#f6c98e"/>
+<rect y="120" width="480" height="40" fill="#2c7f8c"/>
+<rect x="30" y="170" width="420" height="150" rx="18" fill="#3aa3b2"/>
+<path d="M60 220 q40 -12 80 0 t80 0 t80 0 t80 0" stroke="#bfeaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M60 262 q40 -12 80 0 t80 0 t80 0 t80 0" stroke="#bfeaf0" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+<g transform="translate(70 330)"><rect width="110" height="16" rx="8" fill="#f4ede1"/><rect x="70" y="-24" width="40" height="28" rx="8" fill="#f4ede1" transform="rotate(-20 90 -10)"/></g>
+<g transform="translate(290 330)"><rect width="110" height="16" rx="8" fill="#f4ede1"/><rect x="70" y="-24" width="40" height="28" rx="8" fill="#f4ede1" transform="rotate(-20 90 -10)"/></g>
+<circle cx="380" cy="70" r="36" fill="#ffe3b0"/>
+</svg>
+</div></section>
+
+<section class="band rooms" id="rooms"><div class="wrap">
+<h2>Rooms and suites</h2>
+<p>Prices are per night for two guests, including breakfast and taxes.</p>
+<div class="grid" id="roomGrid"></div>
+</div></section>
+
+<section class="band" id="amenities"><div class="wrap">
+<h2>Everything is included</h2>
+<div class="amen" id="amenList"></div>
+</div></section>
+
+<section class="band dine" id="dining"><div class="wrap">
+<div>
+<h2>Dinner on the roof</h2>
+<p>Our rooftop grill serves fresh catch, slow-cooked lamb and mezze under the stars. Hotel guests get a table first.</p>
+<ul>
+<li><span>Breakfast terrace</span><span>6:30 to 10:30 AM</span></li>
+<li><span>Pool bar and cafe</span><span>10 AM to 7 PM</span></li>
+<li><span>Rooftop grill</span><span>6:30 to 11 PM</span></li>
+</ul>
+</div>
+<svg viewBox="0 0 480 340" role="img" aria-label="Illustration of a rooftop table set for dinner at night">
+<rect width="480" height="340" rx="24" fill="#0a2a32"/>
+<g fill="#ffe3b0"><circle cx="60" cy="50" r="2"/><circle cx="140" cy="30" r="2"/><circle cx="300" cy="60" r="2"/><circle cx="410" cy="40" r="2"/><circle cx="230" cy="24" r="2"/></g>
+<circle cx="380" cy="80" r="26" fill="#f4ede1"/>
+<path d="M30 120 Q240 160 450 120" stroke="#ffd48a" stroke-width="2" fill="none"/>
+<g fill="#ffd48a"><circle cx="80" cy="132" r="6"/><circle cx="160" cy="144" r="6"/><circle cx="240" cy="148" r="6"/><circle cx="320" cy="144" r="6"/><circle cx="400" cy="132" r="6"/></g>
+<ellipse cx="240" cy="250" rx="160" ry="34" fill="#f4ede1"/>
+<rect x="228" y="250" width="24" height="70" fill="#d8ccb8"/>
+<circle cx="180" cy="244" r="18" fill="#e8704a"/><circle cx="300" cy="244" r="18" fill="#e8704a"/>
+<rect x="234" y="200" width="12" height="40" rx="4" fill="#fff"/><path d="M240 192 q6 8 0 12 q-6 -4 0 -12z" fill="#ffd48a"/>
+</svg>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+<div class="info">
+<h2>Book direct and save 10%</h2>
+<p>Send a request and our front desk will confirm your room by email within the hour.</p>
+<dl>
+<dt>Check-in</dt><dd>from 2 PM</dd>
+<dt>Check-out</dt><dd>until 12 noon, late checkout on request</dd>
+<dt>Phone</dt><dd>+971 4 555 0142</dd>
+<dt>Email</dt><dd>stay@marsalumen.example</dd>
+<dt>Address</dt><dd>Beach Road, Seafront District</dd>
+</dl>
+</div>
+<form class="bform" id="bform">
+<label>Full name<input id="b-name" required autocomplete="name"></label>
+<label>Email<input id="b-email" type="email" required autocomplete="email"></label>
+<label>Check-in<input id="b-in" type="date" required></label>
+<label>Check-out<input id="b-out" type="date" required></label>
+<label>Room<select id="b-room"></select></label>
+<label>Guests<select id="b-guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label class="full">Special requests<textarea id="b-notes" rows="3" placeholder="Airport pickup, a cot, a high floor"></textarea></label>
+<button class="btn full" type="submit">Send booking request</button>
+<p class="msg" id="b-msg" role="status"></p>
+</form>
+</div>
+<div class="wrap"><p class="note">Sample website. Marsa Lumen is a fictional hotel, and its prices, phone number and address are examples.</p></div>
+</section>
+
+<footer><div class="wrap">
+<div><strong style="font-family:Fraunces,serif;font-size:20px">Marsa Lumen</strong><br><small>Beach Road, Seafront District</small></div>
+<small>Sample website designed by Gulfline Digital</small>
+</div></footer>
+
+<script>
+{
+const rooms=[
+ {n:'Sea view room',s:'28 m²',b:'King or twin',v:'Balcony',p:540},
+ {n:'Pool terrace room',s:'32 m²',b:'King',v:'Steps to the pool',p:620},
+ {n:'Family suite',s:'48 m²',b:'King and 2 singles',v:'Sea view lounge',p:860},
+ {n:'Rooftop suite',s:'64 m²',b:'King',v:'Private terrace and hot tub',p:1250}
+];
+const pal=['#0d4f5c','#2c7f8c','#e8704a','#c99f6c'];
+const art=(i)=>`<svg viewBox="0 0 400 220" aria-hidden="true"><rect width="400" height="220" fill="${pal[i]}"/><rect x="0" y="0" width="400" height="120" fill="#f6c98e" opacity=".55"/><rect x="40" y="40" width="150" height="90" rx="6" fill="#bfeaf0"/><path d="M40 100h150" stroke="#2c7f8c" stroke-width="18"/><rect x="200" y="120" width="170" height="60" rx="10" fill="#f4ede1"/><rect x="200" y="104" width="60" height="24" rx="8" fill="#fff"/><rect x="290" y="104" width="60" height="24" rx="8" fill="#fff"/><rect x="0" y="180" width="400" height="40" fill="#000" opacity=".15"/></svg>`;
+document.getElementById('roomGrid').innerHTML=rooms.map((r,i)=>`<article class="room">${art(i)}<div class="body"><h3>${r.n}</h3><div class="tags"><span>${r.s}</span><span>${r.b}</span><span>${r.v}</span></div><div class="price"><span><strong>AED ${r.p}</strong> / night</span><a class="btn" href="#book" data-room="${i}">Select</a></div></div></article>`).join('');
+document.getElementById('b-room').innerHTML=rooms.map(r=>`<option>${r.n}</option>`).join('');
+document.querySelectorAll('[data-room]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('b-room').selectedIndex=+a.dataset.room}));
+const am=[
+ ['Private beach','Loungers, towels and shade, served from the pool bar.','M8 34h28M12 34l10-20 10 20M22 14v-6'],
+ ['Infinity pool','Heated in winter, open from 7 AM to 9 PM.','M6 28q4-4 8 0t8 0t8 0t8 0M6 36q4-4 8 0t8 0t8 0t8 0M14 22V8h16v14'],
+ ['Free breakfast','A full buffet on the terrace every morning.','M10 20h24v4a12 12 0 0 1-24 0zM34 22h4a4 4 0 0 1 0 8h-5M16 14v-4M22 14v-6M28 14v-4'],
+ ['Airport pickup','Book a car with us and we meet you at arrivals.','M6 28h32l-4-10H10zM10 28v6M34 28v6M12 34h4M28 34h4'],
+ ['Spa and gym','Massage rooms, steam room and a 24-hour gym.','M10 22h24M8 18v8M36 18v8M14 16v12M30 16v12'],
+ ['Fast Wi-Fi','Free in every room and across the beach.','M8 18a20 20 0 0 1 28 0M13 23a13 13 0 0 1 18 0M18 28a6 6 0 0 1 8 0M22 33h0']
+];
+document.getElementById('amenList').innerHTML=am.map(a=>`<div><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#e8704a" opacity=".15"/><path d="${a[2]}" fill="none" stroke="#e8704a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>${a[0]}</h3><p>${a[1]}</p></div></div>`).join('');
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const t=new Date();const a1=new Date(t);a1.setDate(t.getDate()+7);const a2=new Date(t);a2.setDate(t.getDate()+10);
+['q-in','b-in'].forEach(id=>{const e=document.getElementById(id);if(!e.value)e.value=ymd(a1);e.min=ymd(t)});
+['q-out','b-out'].forEach(id=>{const e=document.getElementById(id);if(!e.value)e.value=ymd(a2);e.min=ymd(t)});
+document.getElementById('quick').addEventListener('submit',e=>{e.preventDefault();document.getElementById('b-in').value=document.getElementById('q-in').value;document.getElementById('b-out').value=document.getElementById('q-out').value;document.getElementById('rooms').scrollIntoView()});
+document.getElementById('bform').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const n=document.getElementById('b-name').value.trim().split(' ')[0]||'there';document.getElementById('b-msg').textContent=`Thank you, ${n}. This is a sample site, so no booking was sent.`;f.reset();document.getElementById('b-in').value=ymd(a1);document.getElementById('b-out').value=ymd(a2)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Wasaif Garage concept</title>
+<meta name="claude:search" content="A concept website design for Al Wasaif Garage, a car repair workshop in Ajman. Visitors see the services offered, why to choose the garage, opening details and a service booking form. It has an illustrated workshop hero with a car on a lift in deep blue, steel grey and safety orange. An auto repair garage website template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f9,#0b1220);--ink:light-dark(#0e1a2b,#e8eef6);--soft:light-dark(#4e5d70,#a3b1c2);--blue:#123a6b;--orange:#ff7a1a;--card:light-dark(#fff,#121c2e);--line:light-dark(#dbe2ea,#243248)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.02;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(40px,6.5vw,64px)}h2{font-size:clamp(32px,4.5vw,46px)}h3{font-size:24px;font-weight:700}
+svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,90px)}
+.concept{background:var(--orange);color:#1a0e04;text-align:center;font-weight:700;font-size:14px;padding:6px 16px}
+header{position:sticky;top:0;z-index:5;background:#0a1d36;color:#fff}
+nav{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:800;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo svg{width:34px;height:34px}
+.links{display:flex;gap:22px;margin-left:auto}
+.links a{text-decoration:none;color:#b9c7d8}
+.links a:hover{color:#fff}
+@media(max-width:760px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:6px;background:var(--orange);color:#1a0e04;font:700 17px Barlow,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.line{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero p{font-size:19px;color:#cdd8e6;max-width:500px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.strip{background:#0a1d36;color:#e8eef6}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;padding-block:22px}
+.strip div{display:flex;gap:12px;align-items:center;font-weight:700}
+.strip svg{width:30px;height:30px;flex:none}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:26px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:8px;align-content:start}
+.svc svg{width:48px;height:48px}
+.svc p{margin:0;color:var(--soft)}
+.why{background:var(--card);border-block:1px solid var(--line)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:820px){.why .wrap{grid-template-columns:1fr}}
+.steps{display:grid;gap:14px;margin-top:18px}
+.steps div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
+.steps b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--orange);color:#1a0e04;font:800 22px "Barlow Condensed",sans-serif}
+.steps p{margin:2px 0 0;color:var(--soft)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:18px 0}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+.blank{border-bottom:2px dashed var(--line);padding-bottom:2px}
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.full{grid-column:1/-1}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:14px;font-weight:700;color:var(--soft)}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:46px;padding:10px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.msg{grid-column:1/-1;margin:0;font-weight:700;color:var(--orange)}
+footer{background:#0a1d36;color:#b9c7d8;padding-block:32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+.note{font-size:13px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Concept design by Gulfline Digital. Phone, address and hours are placeholders until the garage confirms them.</div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#ff7a1a"/><path d="M12 26l9-9a5 5 0 1 1 3 3l-9 9z" fill="#0a1d36"/></svg>Al Wasaif Garage</a>
+<div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#book">Book a service</a></div>
+<a class="btn" href="#book">Book now</a>
+</nav></div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<div>
+<h1>Car repair and servicing in Ajman, done right the first time</h1>
+<p>Engine, brakes, AC, electrical and regular servicing for all makes. Tell us the problem, we check it and give you the price before any work starts.</p>
+<div class="cta"><a class="btn" href="#book">Book a service</a><a class="btn line" href="#services">Our services</a></div>
+</div>
+<svg viewBox="0 0 600 420" role="img" aria-label="Illustration of a garage workshop with a car raised on a lift and tools on the wall">
+<defs><linearGradient id="car" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef6"/><stop offset="1" stop-color="#a9b6c6"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a73"/><stop offset="1" stop-color="#0a1d36"/></linearGradient></defs>
+<rect width="600" height="420" rx="18" fill="#1a4a85"/>
+<rect y="320" width="600" height="100" fill="url(#floor)"/>
+<g stroke="#ff7a1a" stroke-width="10"><path d="M0 330l40 -10M80 330l40 -10M160 330l40 -10M240 330l40 -10M320 330l40 -10M400 330l40 -10M480 330l40 -10M560 330l40 -10" opacity=".7"/></g>
+<rect x="40" y="40" width="160" height="110" rx="8" fill="#0f2f57"/>
+<g fill="#b9c7d8"><rect x="58" y="58" width="10" height="70" rx="4"/><rect x="82" y="58" width="10" height="56" rx="4"/><rect x="106" y="58" width="10" height="62" rx="4"/><circle cx="150" cy="78" r="18" fill="none" stroke="#b9c7d8" stroke-width="8"/><rect x="140" y="104" width="22" height="30" rx="4"/></g>
+<rect x="420" y="40" width="140" height="90" rx="8" fill="#0f2f57"/>
+<g fill="#ff7a1a"><rect x="438" y="58" width="104" height="10" rx="5"/><rect x="438" y="80" width="80" height="10" rx="5"/><rect x="438" y="102" width="92" height="10" rx="5"/></g>
+<rect x="110" y="250" width="16" height="80" fill="#ff7a1a"/><rect x="474" y="250" width="16" height="80" fill="#ff7a1a"/>
+<rect x="96" y="240" width="408" height="16" rx="4" fill="#d1dae5"/>
+<g transform="translate(120 140)">
+<path d="M10 90 Q20 40 90 34 L150 4 Q190 -6 250 4 L320 34 Q360 40 360 90 Z" fill="url(#car)"/>
+<path d="M110 34 L158 10 Q190 4 230 10 L270 34 Z" fill="#7fa7d4"/>
+<path d="M190 8 v26" stroke="#d1dae5" stroke-width="5"/>
+<rect x="10" y="70" width="350" height="22" rx="8" fill="#0e1a2b" opacity=".18"/>
+<circle cx="80" cy="92" r="30" fill="#0e1a2b"/><circle cx="80" cy="92" r="13" fill="#b9c7d8"/>
+<circle cx="290" cy="92" r="30" fill="#0e1a2b"/><circle cx="290" cy="92" r="13" fill="#b9c7d8"/>
+<rect x="340" y="56" width="20" height="10" rx="3" fill="#ffd27a"/>
+</g>
+<ellipse cx="300" cy="336" rx="220" ry="10" fill="#000" opacity=".25"/>
+<g transform="translate(470 270)"><rect width="70" height="56" rx="6" fill="#ff7a1a"/><rect y="18" width="70" height="6" fill="#0a1d36" opacity=".3"/><rect y="36" width="70" height="6" fill="#0a1d36" opacity=".3"/></g>
+</svg>
+</div></section>
+
+<div class="strip"><div class="wrap">
+<div><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#ff7a1a" stroke-width="3"/><path d="M9 15l4 4 8-8" stroke="#ff7a1a" stroke-width="3" fill="none"/></svg>Price agreed before work</div>
+<div><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#ff7a1a" stroke-width="3"/><path d="M15 8v8l5 3" stroke="#ff7a1a" stroke-width="3" fill="none"/></svg>Same-day jobs where possible</div>
+<div><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="8" width="24" height="16" rx="3" fill="none" stroke="#ff7a1a" stroke-width="3"/><path d="M3 13h24" stroke="#ff7a1a" stroke-width="3"/></svg>Cash or card</div>
+<div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5 25l10-20 10 20z" fill="none" stroke="#ff7a1a" stroke-width="3"/><path d="M15 12v6M15 21v1" stroke="#ff7a1a" stroke-width="3"/></svg>All makes and models</div>
+</div></div>
+
+<section class="band" id="services"><div class="wrap">
+<h2>What we fix</h2>
+<p>Bring the car in or send us a message with the problem. Prices depend on the car and the parts, so we confirm them after checking.</p>
+<div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band why" id="why"><div class="wrap">
+<div>
+<h2>How a visit works</h2>
+<div class="steps">
+<div><b>1</b><div><h3>Book or walk in</h3><p>Use the form below or come to the workshop.</p></div></div>
+<div><b>2</b><div><h3>We check the car</h3><p>Our mechanic finds the problem and explains it in plain words.</p></div></div>
+<div><b>3</b><div><h3>You approve the price</h3><p>No work starts until you say yes to the quote.</p></div></div>
+<div><b>4</b><div><h3>Pick up your car</h3><p>We show you the old parts we replaced.</p></div></div>
+</div>
+</div>
+<svg viewBox="0 0 480 340" role="img" aria-label="Illustration of a mechanic's clipboard checklist beside a wrench">
+<rect width="480" height="340" rx="18" fill="#123a6b"/>
+<rect x="120" y="40" width="200" height="260" rx="12" fill="#e8eef6"/>
+<rect x="180" y="26" width="80" height="30" rx="8" fill="#ff7a1a"/>
+<g fill="none" stroke="#123a6b" stroke-width="6" stroke-linecap="round"><path d="M150 100l12 12 22-24"/><path d="M150 160l12 12 22-24"/><path d="M150 220l12 12 22-24"/></g>
+<g fill="#a9b6c6"><rect x="200" y="98" width="96" height="12" rx="6"/><rect x="200" y="158" width="80" height="12" rx="6"/><rect x="200" y="218" width="90" height="12" rx="6"/></g>
+<g transform="translate(350 120) rotate(30)"><rect x="-10" y="0" width="20" height="150" rx="10" fill="#b9c7d8"/><circle cx="0" cy="-6" r="30" fill="#b9c7d8"/><rect x="-10" y="-40" width="20" height="30" fill="#123a6b"/></g>
+</svg>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+<div>
+<h2>Book a service</h2>
+<p>Send your details and the garage will call you back to confirm a time.</p>
+<dl>
+<dt>Location</dt><dd>Ajman, UAE. <span class="blank">Street and area to be added</span></dd>
+<dt>Phone</dt><dd><span class="blank">Garage phone number here</span></dd>
+<dt>WhatsApp</dt><dd><span class="blank">WhatsApp number here</span></dd>
+<dt>Hours</dt><dd><span class="blank">Opening hours to be confirmed</span></dd>
+</dl>
+</div>
+<form id="gform">
+<label>Your name<input id="g-name" required autocomplete="name"></label>
+<label>Mobile<input id="g-phone" type="tel" required autocomplete="tel"></label>
+<label>Car make and model<input id="g-car" placeholder="For example Toyota Corolla 2018"></label>
+<label>Service<select id="g-svc"></select></label>
+<label>Preferred day<input id="g-date" type="date"></label>
+<label>Time<select id="g-time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+<label class="full">What is the problem?<textarea id="g-notes" rows="3" placeholder="Noise when braking, AC not cold, warning light on"></textarea></label>
+<button class="btn full" type="submit">Request a booking</button>
+<p class="msg" id="g-msg" role="status"></p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><strong style="font-family:'Barlow Condensed',sans-serif;font-size:22px;color:#fff">Al Wasaif Garage</strong><br>Ajman, UAE</span><span>Concept design by Gulfline Digital</span></div></footer>
+
+<script>
+{
+const s=[
+ ['Engine repair','Diagnosis, tune-ups, leaks, overheating and engine noises.','M6 30h8v-8h6v-4h12v4h6l4 6v10h-6v4H14v-4H6z'],
+ ['Brakes','Pads, discs, brake fluid and ABS warning lights.','M24 6a18 18 0 1 0 0.1 0M24 14a10 10 0 1 0 0.1 0'],
+ ['Car AC','Gas refill, compressor, leaks and weak cooling.','M24 6v36M8 15l32 18M8 33l32-18'],
+ ['Electrical','Battery, starter, alternator, lights and wiring faults.','M26 4L12 28h10l-4 16 16-24H24z'],
+ ['Oil and service','Oil change, filters and full periodic service.','M16 14h16l4 26H12zM20 14V8h8v6'],
+ ['Suspension','Shocks, steering, alignment and tyre balancing.','M10 40l28-32M12 8h8M28 40h8M14 16l20 16']
+];
+document.getElementById('svc').innerHTML=s.map(x=>`<article><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#ff7a1a" opacity=".14"/><path d="${x[2]}" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join('');
+document.getElementById('g-svc').innerHTML=s.map(x=>`<option>${x[0]}</option>`).join('')+'<option>Not sure</option>';
+const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const dt=document.getElementById('g-date'),t=new Date();dt.min=ymd(t);if(!dt.value)dt.value=ymd(t);
+document.getElementById('gform').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('g-name').value.trim().split(' ')[0]||'there';document.getElementById('g-msg').textContent=`Thank you, ${n}. This is a concept design, so no booking was sent.`;e.target.reset();dt.value=ymd(t)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

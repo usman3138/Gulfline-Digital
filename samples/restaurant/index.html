@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Lane restaurant sample</title>
+<meta name="claude:search" content="A sample website for a fictional charcoal grill restaurant called Ember Lane Kitchen. Visitors browse a tabbed menu with prices, see opening hours, and fill in a table reservation form. It has an illustrated grill and dish hero in deep red, saffron and charcoal. A restaurant landing page template for a web design portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Work+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ee,#16100d);--ink:light-dark(#22140f,#f6ece2);--soft:light-dark(#6a5448,#c2ae9f);--red:#9e2a1f;--saf:#f2a43a;--card:light-dark(#fff,#221813);--line:light-dark(#eedcc6,#3a2a22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.06;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+header{position:sticky;top:0;z-index:5;background:#1b110d;color:#f6ece2}
+nav{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{font-family:"Playfair Display",serif;font-size:24px;font-weight:700;text-decoration:none}
+.logo span{color:var(--saf)}
+.links{display:flex;gap:22px;margin-left:auto}
+.links a{text-decoration:none;color:#d9c7b8}
+.links a:hover{color:#fff}
+@media(max-width:760px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--saf);color:#22140f;font-weight:700;text-decoration:none;border:0;font:700 16px "Work Sans",sans-serif;cursor:pointer}
+.btn.dark{background:var(--red);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[role=tab]:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.hero{background:#1b110d;color:#f6ece2}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero p{font-size:19px;color:#e3d2c3;max-width:480px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero .facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;color:#d9c7b8}
+.hero .facts strong{display:block;color:var(--saf);font-size:22px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}
+[role=tab]{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 16px "Work Sans",sans-serif;cursor:pointer}
+[role=tab][aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 40px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item h3{margin:0;font-size:19px}
+.item p{margin:0;color:var(--soft);grid-column:1}
+.item b{font-size:18px;color:var(--red)}
+:root[data-theme=dark] .item b{color:var(--saf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .item b{color:var(--saf)}}
+.tag{display:inline-block;font-size:13px;background:var(--saf);color:#22140f;border-radius:4px;padding:1px 7px;margin-left:8px;vertical-align:middle;font-family:"Work Sans",sans-serif}
+.story{background:var(--red);color:#fff4ea}
+.story .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px}
+.story h3{color:#fff}
+.story p{margin:0;color:#f6dccb}
+.story .num{font-family:"Playfair Display",serif;font-size:46px;color:var(--saf);line-height:1}
+.res .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+@media(max-width:820px){.res .wrap{grid-template-columns:1fr}}
+.hours{list-style:none;padding:0;margin:18px 0}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.full{grid-column:1/-1}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:14px;font-weight:700;color:var(--soft)}
+input,select,textarea{font:16px "Work Sans",sans-serif;min-height:46px;padding:10px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.msg{grid-column:1/-1;margin:0;font-weight:700;color:var(--red)}
+footer{background:#1b110d;color:#d9c7b8;padding-block:36px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.note{font-size:13px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Ember <span>Lane</span></a>
+<div class="links"><a href="#menu">Menu</a><a href="#story">Our kitchen</a><a href="#reserve">Reserve</a></div>
+<a class="btn" href="#reserve">Book a table</a>
+</nav></div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<div>
+<h1>Charcoal grill, slow breads and big family tables</h1>
+<p>Ember Lane Kitchen cooks everything over real charcoal: mixed grills, tandoor breads baked to order, and rice dishes made for sharing.</p>
+<div class="cta"><a class="btn" href="#reserve">Reserve a table</a><a class="btn dark" href="#menu">See the menu</a></div>
+<div class="facts"><div><strong>12 PM to 12 AM</strong>every day</div><div><strong>Family hall</strong>seats 60</div><div><strong>Delivery</strong>within 5 km</div></div>
+</div>
+<svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a charcoal grill with skewers, flatbread and a rice platter">
+<defs><radialGradient id="glow" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#f2a43a" stop-opacity=".55"/><stop offset="1" stop-color="#1b110d" stop-opacity="0"/></radialGradient>
+<linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6ece2"/><stop offset="1" stop-color="#d8c6b4"/></linearGradient></defs>
+<rect width="560" height="440" fill="url(#glow)"/>
+<rect x="60" y="230" width="440" height="40" rx="8" fill="#3a2a22"/>
+<rect x="80" y="270" width="400" height="90" rx="10" fill="#2a1d17"/>
+<g fill="#e5502b"><circle cx="130" cy="262" r="12"/><circle cx="190" cy="266" r="10"/><circle cx="250" cy="260" r="13"/><circle cx="320" cy="265" r="11"/><circle cx="390" cy="261" r="12"/><circle cx="440" cy="266" r="9"/></g>
+<g fill="#f2a43a" opacity=".8"><circle cx="160" cy="258" r="6"/><circle cx="285" cy="256" r="7"/><circle cx="415" cy="257" r="6"/></g>
+<g stroke="#8a8a8a" stroke-width="4"><path d="M70 228h420"/></g>
+<g><path d="M90 210h380" stroke="#b9b9b9" stroke-width="4"/>
+<g fill="#8c3b1f"><rect x="120" y="196" width="40" height="28" rx="10"/><rect x="176" y="196" width="40" height="28" rx="10"/><rect x="232" y="196" width="40" height="28" rx="10"/></g>
+<g fill="#4f8a3a"><rect x="160" y="200" width="14" height="20" rx="4"/><rect x="216" y="200" width="14" height="20" rx="4"/></g>
+<g fill="#c94a2a"><rect x="300" y="196" width="34" height="28" rx="14"/><rect x="344" y="196" width="34" height="28" rx="14"/><rect x="388" y="196" width="34" height="28" rx="14"/></g></g>
+<path d="M150 170 q-10 -30 10 -50 M260 170 q-14 -34 8 -60 M370 170 q-10 -30 12 -54" stroke="#d9c7b8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/>
+<ellipse cx="160" cy="400" rx="120" ry="28" fill="url(#plate)"/>
+<ellipse cx="160" cy="394" rx="84" ry="18" fill="#f2c46a"/>
+<g fill="#fff4dc"><circle cx="130" cy="390" r="4"/><circle cx="150" cy="396" r="4"/><circle cx="175" cy="388" r="4"/><circle cx="192" cy="396" r="4"/></g>
+<path d="M120 380 q20 -14 40 0 q20 -14 40 0" stroke="#8c3b1f" stroke-width="10" fill="none" stroke-linecap="round"/>
+<ellipse cx="400" cy="400" rx="110" ry="24" fill="#c9a57a"/>
+<ellipse cx="400" cy="394" rx="100" ry="20" fill="#e8c592"/>
+<g fill="#b9844f"><circle cx="360" cy="390" r="6"/><circle cx="410" cy="398" r="7"/><circle cx="440" cy="388" r="5"/></g>
+</svg>
+</div></section>
+
+<section class="band" id="menu"><div class="wrap">
+<h2>Menu</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="menu" id="menuList" role="tabpanel"></div>
+<p class="note">Prices in AED and include VAT.</p>
+</div></section>
+
+<section class="band story" id="story"><div class="wrap">
+<div><div class="num">01</div><h3>Charcoal only</h3><p>No gas grills. Every kebab and chop is cooked over lumpwood charcoal for a real smoky taste.</p></div>
+<div><div class="num">02</div><h3>Bread to order</h3><p>Naan and tandoori roti go into the clay oven when you order, so they reach the table hot.</p></div>
+<div><div class="num">03</div><h3>Made for families</h3><p>A quiet family hall, high chairs, and platters sized for four to eight people.</p></div>
+</div></section>
+
+<section class="band res" id="reserve"><div class="wrap">
+<div>
+<h2>Book a table</h2>
+<p>Large groups and birthday tables: tell us in the notes and we will set it up.</p>
+<ul class="hours">
+<li><span>Saturday to Thursday</span><span>12 PM to 12 AM</span></li>
+<li><span>Friday</span><span>1 PM to 1 AM</span></li>
+<li><span>Phone</span><span>+971 4 555 0178</span></li>
+<li><span>Address</span><span>Market Street, Old Town</span></li>
+</ul>
+</div>
+<form id="rform">
+<label>Name<input id="r-name" required autocomplete="name"></label>
+<label>Mobile<input id="r-phone" type="tel" required autocomplete="tel"></label>
+<label>Date<input id="r-date" type="date" required></label>
+<label>Time<select id="r-time"></select></label>
+<label>Guests<select id="r-guests"><option>2</option><option>3</option><option selected>4</option><option>5 to 8</option><option>9 or more</option></select></label>
+<label>Seating<select id="r-seat"><option>Family hall</option><option>Terrace</option><option>Any</option></select></label>
+<label class="full">Notes<textarea id="r-notes" rows="3" placeholder="Birthday, high chair, allergies"></textarea></label>
+<button class="btn dark full" type="submit">Request table</button>
+<p class="msg" id="r-msg" role="status"></p>
+</form>
+</div>
+<div class="wrap"><p class="note">Sample website. Ember Lane Kitchen is a fictional restaurant, and its menu, prices, phone number and address are examples.</p></div>
+</section>
+
+<footer><div class="wrap"><span><strong style="font-family:'Playfair Display',serif;font-size:20px;color:#fff">Ember Lane Kitchen</strong><br>Market Street, Old Town</span><span>Sample website designed by Gulfline Digital</span></div></footer>
+
+<script>
+{
+const menu={
+ 'Grills':[['Mixed grill platter','Lamb chops, chicken tikka, seekh kebab and wings, for two',95,'Popular'],['Lamb chops','Four chops marinated overnight in yogurt and spice',68],['Chicken tikka','Boneless thigh, charcoal smoked',42],['Seekh kebab','Minced beef with green chilli and coriander',38],['Whole grilled fish','Catch of the day with lemon and garlic',85]],
+ 'Rice and curries':[['Lamb biryani','Slow-cooked dum biryani with raita',48,'Popular'],['Chicken karahi','Tomato, ginger and green chilli, cooked to order',45],['Daal makhani','Black lentils simmered overnight',28],['Palak paneer','Spinach and fresh cheese',32]],
+ 'Breads':[['Butter naan','From the clay oven',6],['Garlic naan','With fresh coriander',8],['Tandoori roti','Wholewheat',4],['Cheese naan','Stuffed with melting cheese',12]],
+ 'Drinks and desserts':[['Fresh lime mint','',14],['Mango lassi','',16],['Karak tea','',6],['Kunafa','Warm, with pistachio',24],['Kheer','Rice pudding with cardamom',18]]
+};
+const tabs=document.getElementById('tabs'),list=document.getElementById('menuList');
+const keys=Object.keys(menu);
+tabs.innerHTML=keys.map((k,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===0}">${k}</button>`).join('');
+const show=i=>{tabs.querySelectorAll('[role=tab]').forEach((b,j)=>b.setAttribute('aria-selected',j===i));list.innerHTML=menu[keys[i]].map(m=>`<div class="item"><h3>${m[0]}${m[3]?`<span class="tag">${m[3]}</span>`:''}</h3><b>AED ${m[2]}</b>${m[1]?`<p>${m[1]}</p>`:''}</div>`).join('')};
+tabs.querySelectorAll('[role=tab]').forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+tabs.addEventListener('keydown',e=>{const c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=(c+(e.key==='ArrowRight'?1:keys.length-1))%keys.length;show(n);tabs.children[n].focus()}});
+show(0);
+const times=[];for(let h=12;h<24;h++)for(const m of['00','30'])times.push(`${h>12?h-12:h}:${m} ${h<12?'AM':'PM'}`);
+const ts=document.getElementById('r-time');ts.innerHTML=times.map(t=>`<option${t==='8:00 PM'?' selected':''}>${t}</option>`).join('');
+const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const dt=document.getElementById('r-date'),t=new Date();dt.min=ymd(t);if(!dt.value)dt.value=ymd(t);
+document.getElementById('rform').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('r-name').value.trim().split(' ')[0]||'there';document.getElementById('r-msg').textContent=`Thank you, ${n}. This is a sample site, so no booking was sent.`;e.target.reset();dt.value=ymd(t);ts.value='8:00 PM'});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

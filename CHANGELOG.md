@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-23 - Replaced the "Our work" section on `index.html` and `ar/index.html` with eight labelled project cards and a filter; added sample sites in `samples/` (hotel, restaurant, store, garage concept), `noindex` and not in the sitemap.
 - 2026-12-21 - Published `blog/service-demo-video-captions-transcript.html` (scheduled 2026-12-21); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-18 - Published `blog/search-ads-local-presence-targeting.html` (scheduled 2026-12-18); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.
 - 2026-12-17 - Added `leads/find_leads.py` (Google Places API New text search for businesses with no website; key from `GOOGLE_PLACES_KEY`, `.env` git-ignored). Internal tool, not part of the site, nothing deployed. Logic checked with mock data; live API run pending a key.
