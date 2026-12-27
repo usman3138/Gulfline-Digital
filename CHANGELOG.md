@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-27 - Location card on `contact.html` and `ar/contact.html` now says clients can meet in person anywhere in the UAE or work online (EN and AR).
 - 2026-12-23 - Added a "Hire me on Fiverr" button under the "Our work" cards on `index.html` and `ar/index.html`, linking to the website gig.
 - 2026-12-23 - Replaced the "Our work" section on `index.html` and `ar/index.html` with eight labelled project cards and a filter; added sample sites in `samples/` (hotel, restaurant, store, garage concept), `noindex` and not in the sitemap.
 - 2026-12-21 - Published `blog/service-demo-video-captions-transcript.html` (scheduled 2026-12-21); updated bilingual blog card, RSS and sitemap. Sources reviewed on the article.

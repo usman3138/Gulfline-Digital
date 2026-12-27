@@ -1,6 +1,10 @@
 # Project status
 
-## Current update — 2026-12-09
+## Current update — 2026-12-27
+
+The contact pages (EN and AR) now say clients can meet in person anywhere in the UAE or work online. No version number is used on this site.
+
+## Previous update — 2026-12-09
 
 Implemented the English and Arabic project-intake form with contact-page links. Local site checks and bilingual Node message-link checks passed. Published live 2026-12-09 (checked in Chrome on a local preview, EN and AR; no version number used on this site). Pages are noindex and not in the sitemap.
 
